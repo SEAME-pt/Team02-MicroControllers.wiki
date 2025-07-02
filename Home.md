@@ -15,17 +15,10 @@ This part of the project handles the embedded logic that runs on Arduino boards.
 
 ---
 
-## Kitronik Folder
+## Kitronik [WIKI](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/KitroniK-%E2%80%90-Micro:Bit)
 
 The `Kitronik/` folder includes Python scripts and HEX files for micro:bit devices that simulate or control different modules:
-
-- **accessGate**: Controls a gate barrier checking car proximity.
-- **lamp**: Simulates a road lamp that turns on when a car is nearby.
-- **car**: Continuosly broadcasts a signal to simulate a car approaching the system units.
-- **stopBit**: Manages the traffic lights logic and comunication for intersections.
-
-Precompiled `.hex` files are included for direct flashing to micro:bit devices, and images help illustrate how the system is wired and connected.
-
+Precompiled `.hex` files are included for direct flashing to micro:bit.
 ---
 
 
