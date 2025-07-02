@@ -15,7 +15,8 @@ This part of the project handles the embedded logic that runs on Arduino boards.
 
 ---
 
-## Kitronik [WIKI](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/KitroniK-%E2%80%90-Micro:Bit)
+## Kitronik Folder
+[WIKI Page here](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/KitroniK-%E2%80%90-Micro:Bit)
 
 The `Kitronik/` folder includes Python scripts and HEX files for micro:bit devices that simulate or control different modules:
 Precompiled `.hex` files are included for direct flashing to micro:bit.
