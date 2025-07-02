@@ -42,6 +42,12 @@ This project simulates a basic **Smart City** setup using Micro:bit devices for 
 
 ----
 
+### StopBit - Traffic Lights
+
+Traffic Light Control system for intersections [WIKI: Traffic Lights System](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections).
+
+----
+
 ## 💻How to Upload the Code
 
 ### Option 1: Use Microsoft MakeCode (Recommended for Editing)
