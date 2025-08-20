@@ -11,7 +11,6 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 - Sends calculated speed via **CAN-Bus**.
 - Receives CAN messages that toggle lights and indicators.
 
-**Libraries:**
 | Library      | Purpose |
 |-------------|--------------------------------------|
 | [mcp_can](https://github.com/coryjfowler/MCP_CAN_lib) | Handles CAN communication using MCP2515 |
