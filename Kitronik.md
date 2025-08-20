@@ -44,7 +44,7 @@ Sends `"on"` messages continuously to nearby devices.
 **Output**
 - Triggers **lamp** and **gate** devices within RSSI range.
 
----
+
 
 # Lamp Micro:bit
 
@@ -62,7 +62,7 @@ Sends `"on"` messages continuously to nearby devices.
 - Visual feedback on the LED matrix.
 - Automatic lamp shutdown after timeout.
 
----
+
 
 # Gate Micro:bit
 
@@ -78,7 +78,7 @@ Sends `"on"` messages continuously to nearby devices.
   - **Gate Open** → Up arrow.
   - **Gate Closed** → Door icon.
 
----
+
 
 # StopBit – Traffic Lights System
 **Purpose:**
@@ -87,7 +87,7 @@ Sends `"on"` messages continuously to nearby devices.
 See the dedicated wiki page:  
 [**StopBit: Decentralized Traffic Light System**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections)
 
----
+
 
 ## Instructions
 
