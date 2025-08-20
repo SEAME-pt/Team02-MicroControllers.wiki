@@ -10,7 +10,7 @@ This contains the C++ source code and configuration for microcontroller logic, d
 
 ---
 
-## Module Descriptions
+## Components Table
 
 | Component        | Description                                 |
 |------------------|---------------------------------------------|
