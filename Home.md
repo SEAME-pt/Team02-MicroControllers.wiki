@@ -1,8 +1,7 @@
-# Team02-MicroControllers
+**MicroControllers**
 
-Embedded microcontroller logic (Arduino, micro:bit) for integration into the autonomous vehicle platform.
+Embedded microcontroller logic (Arduino, micro:bit) for integration into the autonomous vehicle platform and smart city ecosystem.
 
----
 
 ## Documentation Pages
 
@@ -11,8 +10,7 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - [Traffic Light Automation](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections) - Smart Traffic lights using Micro:Bit
 - [MicroBit Images](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media) - Gallery for Micro:Bit
 - [Hardware Interfaces](Hardware-Interfaces) – Pin assignment, wiring diagrams, hardware setup. 
-- Esse ultimo fazemos ??? e agora fotos dos testes e assim com can bus metemos e a testar os ecrãs led e outras cenas?
----
+> Esse ultimo fazemos ??? e agora fotos dos testes e assim com can bus metemos e a testar os ecrãs led e outras cenas?
 
 ## Contents Table
 
@@ -23,7 +21,6 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 | `Kitronik/*.py`            | micro:bit Python scripts: barrier, car broadcaster, lamp receiver, stopBit |
 | `Kitronik/hex/*.hex`       | Prebuilt HEX binaries for micro:bit – immediate flashing available |
 
----
 
 ## Technical Highlights
 
@@ -69,7 +66,6 @@ Team02-MicroControllers/
 ├── CMakeLists.txt
 └── README.md
 ```
-
----
+___
 
 > To navigate use the links above, and side bars.
