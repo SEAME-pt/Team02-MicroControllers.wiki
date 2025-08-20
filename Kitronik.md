@@ -1,4 +1,3 @@
-**Micro:bit Smart City ecosystem Project**
 
 Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system.
 Devices communicate via **radio signals** based on **RSSI** (signal strength) to coordinate behaviors in real time.
@@ -109,13 +108,15 @@ See the dedicated wiki page:
 
 ---
 
-# Technicals
+**Radio Configuration**
 
 | Setting          | Default | Description |
 |------------------|--------|-------------|
 | **Radio Group**  | `7`    | Use different groups for parallel setups. |
 | **RSSI Threshold** | `-45` dBm | Higher = closer detection; lower = farther detection. |
 | **Lamp IDs**    | `"01"` | Assign unique IDs for each lamp for logs and future expansions. |
+
+___
 
 **Visual Indicators**
 
@@ -126,4 +127,3 @@ See the dedicated wiki page:
 | Gate Closed     | Door icon             |
 | Gate Open       | Up arrow              |
 
----
