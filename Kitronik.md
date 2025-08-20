@@ -1,3 +1,5 @@
+> [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
+
 **Kitronik | Micro:Bit ecosystem:**
 
 Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system. Communication via **radio signals** based on **RSSI** (signal strength) for real time latency.
@@ -128,4 +130,4 @@ ___
 
 ___
 
-### [**Click here to see the Hardware Images**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
+[**Click here to see the Hardware Images**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
