@@ -93,20 +93,20 @@ if (parkingLight) {
 **Install PlatformIO**
    - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and follow instructions.
 
-**Or via CLI:**  
-     ```bash
-   #install framework
-   pip install platformio
+### **Or Install via CLI**
+```bash
+# Install PlatformIO globally via pip
+pip install platformio
 
-   #Build the Firmware
-   pio run
+# Build the firmware
+pio run
 
-   #Upload to Board
-   pio run --target upload
+# Upload firmware to the Arduino board
+pio run --target upload
 
-   #Monitor Serial Output
-   pio device monitor
-   ```
+# Start the serial monitor (default 9600 baud)
+pio device monitor
+```
 ---
 
 > **Tip:** This Arduino logic is a core component of the vehicle system.
