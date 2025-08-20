@@ -5,9 +5,9 @@ Devices communicate via **radio signals** based on **RSSI** (signal strength) to
 
 ---
 
-#Overview
+# Overview
 **Purpose:**
--Create an autonomous, radio-based infrastructure for testing smart mobility concepts.
+- Create an autonomous, radio-based infrastructure for testing smart mobility concepts.
 
 **Features:**
 - Automatic streetlamp control.
