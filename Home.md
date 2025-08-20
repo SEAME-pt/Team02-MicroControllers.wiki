@@ -30,7 +30,6 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - Inclusion of **precompiled HEX binaries** for quick hardware deployment.
 - Micro:Bit Smart City ecosystem automation for street lamps, traffic lights, proximity, etc.
 
----
 
 ## Repository Structure
 
