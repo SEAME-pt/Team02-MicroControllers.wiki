@@ -31,7 +31,7 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - Micro:Bit Smart City ecosystem automation for street lamps, traffic lights, proximity, etc.
 
 
-## Repository Structure
+## Repo Structure
 
 ```
 Team02-MicroControllers/
