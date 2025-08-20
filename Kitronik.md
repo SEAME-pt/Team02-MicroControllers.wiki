@@ -128,5 +128,4 @@ ___
 
 ___
 
-
-# [**Hardware Images Page**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
+### [**Click here to see the Hardware Images**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
