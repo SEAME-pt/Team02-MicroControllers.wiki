@@ -6,10 +6,12 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 
 ## Documentation Pages
 
-- **[Arduino](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Arduino)** – C++, sensors, LED control, CAN communication.
-- **[Kitronik / micro:bit](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik)** – Code for micro:bit ecosystems.
-- **[Tests & Debugging](Tests-Debugging)** – Testing strategies and debugging workflows.
-- **[Hardware Interfaces](Hardware-Interfaces)** – Pin assignment, wiring diagrams, and hardware setup.
+- [Arduino](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Arduino) – C++, sensors, LED control, CAN communication.
+- [Kitronik / micro:bit](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik) – Code for micro:bit ecosystems.
+- [Traffic Light Automation](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections) - Smart Traffic lights using Micro:Bit
+- [MicroBit Images]() - Gallery for Micro:Bit
+
+- [Hardware Interfaces](Hardware-Interfaces) – Pin assignment, wiring diagrams, and hardware setup. ??? e agora fotos dos testes e assim com can bus metemos?
 ---
 
 ## Contents Table
