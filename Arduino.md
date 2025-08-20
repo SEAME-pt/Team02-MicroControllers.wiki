@@ -5,14 +5,13 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 
 ## Overview
 
-- **Board**: Arduino **UNO**
-- **Arduino Framework**: PlatformIO
-- **Main Features**:
-  - Reads input from wheel speed and other sensors.
-  - Calculates **RPM** using interrupts and smoothing filters.
-  - Controls headlights, blinkers, fog lights, and parking lights.
-  - Sends calculated speed via **CAN-Bus**.
-  - Receives CAN messages that toggle lights and indicators.
+- Board: Arduino **UNO**
+- Arduino Framework: PlatformIO
+- Reads input from wheel speed and other sensors.
+- Calculates **RPM** using interrupts and smoothing filters.
+- Controls headlights, blinkers, fog lights, and parking lights.
+- Sends calculated speed via **CAN-Bus**.
+- Receives CAN messages that toggle lights and indicators.
 
 ---
 
