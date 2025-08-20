@@ -9,8 +9,7 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - [Arduino](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Arduino) – C++, sensors, LED control, CAN communication.
 - [Kitronik / micro:bit](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik) – Code for micro:bit ecosystems.
 - [Traffic Light Automation](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections) - Smart Traffic lights using Micro:Bit
-- [MicroBit Images]() - Gallery for Micro:Bit
-
+- [MicroBit Images](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media) - Gallery for Micro:Bit
 - [Hardware Interfaces](Hardware-Interfaces) – Pin assignment, wiring diagrams, and hardware setup. ??? e agora fotos dos testes e assim com can bus metemos?
 ---
 
@@ -73,27 +72,3 @@ Team02-MicroControllers/
 ---
 
 > To navigate use the links above, and side bars.
-
-
-
-# Old Stuff to be deleted later.
-__________
-- Arduino Folder
-
-The `Arduino/` folder contains the C++ source code for microcontrollers using the PlatformIO environment along with testing code. The main logic is located in `src/main.cpp`:
-
-- Read sensor inputs
-- Control of LED Car lights beams and blinkers.
-- Uses CAN-Bus comunication protocol.
-
-This part of the project handles the embedded logic that runs on Arduino boards.
-
----
-
-- Kitronik Folder
-
-[Link to Kitronik Wiki](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/KitroniK-%E2%80%90-Micro:Bit)
-
-The `Kitronik/` folder includes Python scripts and HEX files for micro:bit devices that simulate or control different modules:
-Precompiled `.hex` files are included for direct flashing to micro:bit.
-
