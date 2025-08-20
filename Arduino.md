@@ -91,9 +91,10 @@ if (parkingLight) {
 ## Instructions
 
 **Install PlatformIO**
-   - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and follow instructions.
+ - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and follow instructions.
 
-### **Or Install via CLI**
+**Or Via CLI**
+
 ```bash
 # Install PlatformIO globally via pip
 pip install platformio
