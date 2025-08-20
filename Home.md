@@ -10,7 +10,8 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - [Kitronik / micro:bit](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik) – Code for micro:bit ecosystems.
 - [Traffic Light Automation](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections) - Smart Traffic lights using Micro:Bit
 - [MicroBit Images](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media) - Gallery for Micro:Bit
-- [Hardware Interfaces](Hardware-Interfaces) – Pin assignment, wiring diagrams, and hardware setup. ??? e agora fotos dos testes e assim com can bus metemos?
+- [Hardware Interfaces](Hardware-Interfaces) – Pin assignment, wiring diagrams, hardware setup. 
+- Esse ultimo fazemos ??? e agora fotos dos testes e assim com can bus metemos e a testar os ecrãs led e outras cenas?
 ---
 
 ## Contents Table
@@ -30,7 +31,7 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 - Embedded **LED and blinker control** with **CAN-Bus integration** for synchronized system communication.
 - Ready-to-flash **micro:bit Python scripts**: `accessGate`, `car`, `lamp`, `stopBit`.
 - Inclusion of **precompiled HEX binaries** for quick hardware deployment.
-- Clean folder structure: clear separation between `Arduino/` and `Kitronik/` with intuitive organization.
+- Micro:Bit Smart City ecosystem automation for street lamps, traffic lights, proximity, etc.
 
 ---
 
