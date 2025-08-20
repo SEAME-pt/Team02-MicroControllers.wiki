@@ -1,8 +1,6 @@
 
 This contains the C++ source code and configuration for microcontroller logic, developed within the PlatformIO framework. It handles multiple sensors data, LED controls (including blinkers and headlights), and communication over the CAN-Bus protocol.
 
----
-
 ## Overview
 
 - **Main Functionality**:
