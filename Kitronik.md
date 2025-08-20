@@ -20,7 +20,7 @@ Devices communicate via **radio signals** based on **RSSI** (signal strength) to
 
 ---
 
-*Organization**
+**Organization**
 
 | File / Folder   | Purpose |
 |-----------------|--------------------------------------|
@@ -36,7 +36,7 @@ Devices communicate via **radio signals** based on **RSSI** (signal strength) to
 **Purpose:** Act as a mobile broadcasting unit ("car").  
 Sends `"on"` messages continuously to nearby devices.
 
-## Process
+**Process**
 - Sets **radio group = 7**.
 - Sets **transmit power = 7** *(maximum, default = 6)*.
 - Broadcasts `"on"` signal at constant intervals.
@@ -51,7 +51,7 @@ Sends `"on"` messages continuously to nearby devices.
 
 **Purpose:** Act as a streetlamp controller, reacting to nearby cars.
 
-## Process
+**Process**
 - Listens on **radio group 7**.
 - Checks **RSSI threshold = -50 dBm**:
   - If stronger, turns lamp **ON**.
@@ -69,7 +69,7 @@ Sends `"on"` messages continuously to nearby devices.
 
 **Purpose:** Control automatic gates using a servo motor.
 
-## Process
+**Process**
 - Listens on **radio group 7**.
 - When RSSI threshold exceeded:
   - Opens gate → servo set to **0°**.
@@ -90,7 +90,7 @@ See the dedicated wiki page:
 
 ---
 
-# Instructions
+## Instructions
 
 **Option 1 — Microsoft MakeCode**
 1. Go to [MakeCode for Micro:bit](https://makecode.microbit.org/).
@@ -117,19 +117,7 @@ See the dedicated wiki page:
 | **RSSI Threshold** | `-45` dBm | Higher = closer detection; lower = farther detection. |
 | **Lamp IDs**    | `"01"` | Assign unique IDs for each lamp for logs and future expansions. |
 
-___
-
-| Component       | Qty | Purpose |
-|---------------|-----|-----------------------|
-| BBC Micro:bit | 3   | Car, Lamp, Gate roles |
-| Servo Motor   | 1   | Opens/closes gate     |
-| LED (optional)| 1+  | Lamp simulation       |
-| USB Cables    | 3   | Firmware flashing     |
-| Battery Packs | 3   | Mobile operation      |
-
----
-
-Visual Indicators
+**Visual Indicators**
 
 | State            | LED Matrix Indicator |
 |------------------|-----------------------|
@@ -139,20 +127,3 @@ Visual Indicators
 | Gate Open       | Up arrow              |
 
 ---
-
-# Reference Images
-
-### Access Gate
-<img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/accessgate.jpg.webp" width="300" alt="Access Gate" />
-
-### Stop:bit
-<img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/stop.jpg.webp" width="300" alt="StopBit" />
-
-### Lamp
-<img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/lamp.webp" width="300" alt="Lamp" />
-
-### Micro:bit Legend
-<img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/mirobitlegend.png" width="600" alt="Micro:bit Legend" />
-
-### Micro:bit Setup
-<img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/microbitscheme.png" width="600" alt="Micro:bit Setup" />
