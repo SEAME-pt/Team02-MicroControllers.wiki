@@ -1,9 +1,85 @@
 # Team02-MicroControllers
 
-This repository contains code and resources developed by Team 02 for microcontroller-based systems intalled on the Jetson Car. 
-The project includes both Arduino logic (written in C++) and micro:bit components with working python code.
+Embedded microcontroller logic (Arduino, micro:bit) for integration into the autonomous vehicle platform.
 
-## Arduino Folder
+---
+
+## Documentation Pages
+
+- **[Arduino Folder](Arduino-Folder)** – C++ logic, PlatformIO environment, sensor reading, LED control, and CAN communication.
+- **[Kitronik / micro:bit](Kitronik-Folder)** – Python scripts, `.hex` files, simulation, and micro:bit module control.
+- **[Hex Binaries](Hex-Binaries)** – Precompiled HEX files for micro:bit flashing (optional).
+- **[Tests & Debugging](Tests-Debugging)** – Testing strategies and debugging workflows.
+- **[Hardware Interfaces](Hardware-Interfaces)** – Pin assignment, wiring diagrams, and hardware setup.
+- **[Repository Structure](Repo-Structure)** – Quick reference to directory layout.
+
+---
+
+## Tools Table
+
+| Script / File               | Purpose |
+|----------------------------|---------|
+| `Arduino/src/main.cpp`     | Main logic: sensor input, LED control, blinkers, CAN communication |
+| `Arduino/platformio.ini`   | PlatformIO configuration for build & deployment |
+| `Kitronik/*.py`            | micro:bit Python scripts: barrier, car broadcaster, lamp receiver, stopBit |
+| `Kitronik/hex/*.hex`       | Prebuilt HEX binaries for micro:bit – immediate flashing available |
+
+---
+
+## Technical Highlights
+
+- Unified **PlatformIO environment for Arduino**, simplifying build, testing, and flashing.
+- Embedded **LED and blinker control** with **CAN-Bus integration** for synchronized system communication.
+- Ready-to-flash **micro:bit Python scripts**: `accessGate`, `car`, `lamp`, `stopBit`.
+- Inclusion of **precompiled HEX binaries** for quick hardware deployment.
+- Clean folder structure: clear separation between `Arduino/` and `Kitronik/` with intuitive organization.
+
+---
+
+## Repository Structure
+
+```
+Team02-MicroControllers/
+├── Arduino/
+│   ├── include/
+│   ├── lib/
+│   ├── src/
+│   │   └── main.cpp
+│   ├── test/
+│   └── platformio.ini
+├── Kitronik/
+│   ├── accessGate/
+│   │   └── barrier.py
+│   ├── car/
+│   │   └── car.py
+│   ├── hex/
+│   │   ├── microbit-accessGate.hex
+│   │   ├── microbit-carBroadcaster.hex
+│   │   ├── microbit-lampReceiver.hex
+│   │   └── microbit-stopbit.hex
+│   ├── lamp/
+│   │   └── lamp.py
+│   ├── stopBit/
+│   │   └── stopbit.py
+│   └── images/
+│       ├── accessgate.jpg
+│       ├── lamp.jpg
+│       ├── microbitscheme.png
+│       ├── microbitlegend.png
+│       └── stop.jpg
+├── CMakeLists.txt
+└── README.md
+```
+
+---
+
+> To navigate use the links above, and side bars.
+
+
+
+# Old Stuff to be deleted later.
+__________
+- Arduino Folder
 
 The `Arduino/` folder contains the C++ source code for microcontrollers using the PlatformIO environment along with testing code. The main logic is located in `src/main.cpp`:
 
@@ -15,54 +91,10 @@ This part of the project handles the embedded logic that runs on Arduino boards.
 
 ---
 
-## Kitronik Folder
+- Kitronik Folder
 
 [Link to Kitronik Wiki](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/KitroniK-%E2%80%90-Micro:Bit)
 
 The `Kitronik/` folder includes Python scripts and HEX files for micro:bit devices that simulate or control different modules:
 Precompiled `.hex` files are included for direct flashing to micro:bit.
-
----
-
-## Repo Folder Structure
-
-```
-.
-├── Arduino/                  # Arduino codebase (PlatformIO project)
-│   ├── include/              # Header files (currently placeholder)
-│   ├── lib/                  # External libraries (currently placeholder)
-│   ├── src/                  # Main Arduino code
-│   │   └── main.cpp
-│   ├── test/                 # Tests (currently placeholder)
-│   └── platformio.ini        # PlatformIO configuration
-│
-├── Kitronik/                 # Python scripts and micro:bit hex files
-│   ├── accessGate/          # Controls for barrier
-│   │   └── barrier.py
-│   │
-│   ├── car/                 # Car broadcaster logic
-│   │   └── car.py
-│   │
-│   ├── hex/                 # Precompiled micro:bit HEX files
-│   │   ├── microbit-accessGate.hex
-│   │   ├── microbit-carBroadcaster.hex
-│   │   ├── microbit-lampReceiver.hex
-│   │   └── microbit-stopbit.hex
-│   │
-│   ├── lamp/                # Lamp receiver logic
-│   │   └── lamp.py
-│   │
-│   ├── stopBit/             # Stop bit controller
-│   │   └── stopbit.py
-│   │
-│   └── images/              # System diagrams and images
-│       ├── accessgate.jpg.webp
-│       ├── lamp.webp
-│       ├── microbitscheme.png
-│       ├── mirobitlegend.png
-│       └── stop.jpg.webp
-│
-├── CMakeLists.txt            # Project configuration (placeholder)
-└── README.md                 # This file
-```
 
