@@ -1,5 +1,5 @@
 
-Here we find the microcontroller logic in **C++** and configurations**, developed within the **PlatformIO** framework. It integrates multiple sensors, controls LEDs (blinkers, beams, fog lights, parking lights) and **CAN-Bus** protocol used in the vehicle.
+Here we find the microcontroller logic in **C++**, developed within the **PlatformIO** framework. It integrates multiple sensors, controls LEDs (blinkers, beams, fog lights, parking lights) and **CAN-Bus** protocol used in the vehicle.
 
 ---
 
