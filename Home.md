@@ -65,6 +65,5 @@ Team02-MicroControllers/
 ├── CMakeLists.txt
 └── README.md
 ```
-___
 
 > To navigate use the links above, and side bars.
