@@ -90,8 +90,10 @@ if (parkingLight) {
 
 ## Instructions
 
-**Install PlatformIO**
- - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and follow instructions.
+**Install Arduino IDE**
+ - Platformio VS Code Extension or others.
+ - Arduinos own IDE.
+ - Follow instructions
 
 **Or Via CLI**
 
