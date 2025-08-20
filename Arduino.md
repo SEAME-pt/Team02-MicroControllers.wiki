@@ -5,9 +5,8 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 
 ## Overview
 
-- **Board**: Arduino **UNO** (`atmelavr`)
-- **Arduino Framework**: [PlatformIO](https://platformio.org/)
-  - Dependencies in the `platformio.ini` file 
+- **Board**: Arduino **UNO**
+- **Arduino Framework**: PlatformIO
 - **Main Features**:
   - Reads input from wheel speed and other sensors.
   - Calculates **RPM** using interrupts and smoothing filters.
@@ -24,7 +23,6 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 | [SimpleTimer](https://playground.arduino.cc/Code/SimpleTimer/) | Schedules periodic tasks without blocking |
 | SPI / Wire  | Native Arduino libraries for MCP2515 and I2C |
 
-> **Tip:** You can add custom libraries inside `lib/` and PlatformIO will handle it.
 
 ---
 
@@ -112,4 +110,4 @@ pio device monitor
 ```
 ---
 
-> **Tip:** This Arduino logic is a core component of the vehicle system.
+> This Arduino logic is a core component of the vehicle system.
