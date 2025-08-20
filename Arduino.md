@@ -34,10 +34,9 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 
 **1. Wheel Speed Sensor & RPM Calculation**
 - Uses an **interrupt** to detect pulses from the wheel sensor.
-- Applies:
-  - Debouncing** → ignores false triggers.
-  - Exponential moving average → smooths RPM values.
-  - Circular buffer averaging → adds extra stability.
+- Debouncing** → ignores false triggers.
+- Exponential moving average → smooths RPM values.
+- Circular buffer averaging → adds extra stability.
 
 ```cpp
 attachInterrupt(digitalPinToInterrupt(sensorPin), countPulse, FALLING);
@@ -51,13 +50,9 @@ attachInterrupt(digitalPinToInterrupt(sensorPin), countPulse, FALLING);
 ___
 
 **2. CAN-Bus Communication**
-- Uses an **MCP2515** CAN controller (`MCP_CAN CAN(10)`).
-- Sends vehicle speed periodically (`sendCANMessage()`).
-- Receives messages for:
-  - Blinkers
-  - High/Low beams
-  - Rear fog lights
-  - Parking lights
+- Uses an **MCP2515** CAN controller.
+- Sends vehicle speed periodically.
+- Integrates with Blinkers, High/Low beams, Rear fog and Parking lights.
 
 **Message IDs:**
 | CAN ID  | Function            |
