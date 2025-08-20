@@ -1,7 +1,5 @@
-# Arduino Folder
 
-This folder contains the **C++ source code** and **configuration** for the microcontroller logic, developed within the **PlatformIO** framework.  
-It integrates multiple sensors, controls LEDs (blinkers, beams, fog lights, parking lights), and communicates over the **CAN-Bus** protocol with the rest of the autonomous vehicle platform.
+Here we find the microcontroller logic in **C++** and configurations**, developed within the **PlatformIO** framework. It integrates multiple sensors, controls LEDs (blinkers, beams, fog lights, parking lights) and **CAN-Bus** protocol used in the vehicle.
 
 ---
 
@@ -14,7 +12,7 @@ It integrates multiple sensors, controls LEDs (blinkers, beams, fog lights, park
   - Calculates **RPM** using interrupts and smoothing filters.
   - Controls headlights, blinkers, fog lights, and parking lights.
   - Sends calculated speed via **CAN-Bus**.
-  - Receives CAN commands to toggle lights and indicators.
+  - Receives CAN messages that toggle lights and indicators.
 
 ---
 
@@ -49,7 +47,7 @@ Arduino/
 ├── lib/               # Custom project libraries (optional)
 ├── src/
 │   └── main.cpp       # Core embedded logic
-├── test/              # Reserved for tests (empty for now)
+├── test/              # Reserved for tests (empty)
 └── platformio.ini     # PlatformIO configuration
 ```
 
