@@ -26,11 +26,14 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 ---
 
 ## Technical Highlights
+___
 
 **The Arduino code handles three main subsystems:**  
 1. Sensor reading & RPM calculation  
 2. CAN-Bus communication
 3. Light & blinker control
+
+___
 
 **1. Wheel Speed Sensor & RPM Calculation**
 - Uses an **interrupt** to detect pulses from the wheel sensor.
