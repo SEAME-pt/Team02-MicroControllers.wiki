@@ -40,4 +40,11 @@ This contains the C++ source code and configuration for microcontroller logic, d
 
 ---
 
+* To do:
+- hardware interfacing
+- System conenction
+- protocols
+- other related important stuff
+
+
 > **Tip**: This page is designed to serve as a technical guide for developers working on embedded Arduino logic.
