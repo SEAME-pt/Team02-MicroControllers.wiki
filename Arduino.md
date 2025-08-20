@@ -10,13 +10,6 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 - Controls headlights, blinkers, fog lights, and parking lights.
 - Sends calculated speed via **CAN-Bus**.
 - Receives CAN messages that toggle lights and indicators.
-
-| Library      | Purpose |
-|-------------|--------------------------------------|
-| [mcp_can](https://github.com/coryjfowler/MCP_CAN_lib) | Handles CAN communication using MCP2515 |
-| [SimpleTimer](https://playground.arduino.cc/Code/SimpleTimer/) | Schedules periodic tasks without blocking |
-| SPI / Wire  | Native Arduino libraries for MCP2515 and I2C |
-
 ___
 
 ## Technical Highlights
@@ -25,6 +18,13 @@ ___
 1. Sensor reading & RPM calculation  
 2. CAN-Bus communication
 3. Light & blinker control
+
+
+| Library      | Purpose |
+|-------------|--------------------------------------|
+| [mcp_can](https://github.com/coryjfowler/MCP_CAN_lib) | Handles CAN communication using MCP2515 |
+| [SimpleTimer](https://playground.arduino.cc/Code/SimpleTimer/) | Schedules periodic tasks without blocking |
+| SPI / Wire  | Native Arduino libraries for MCP2515 and I2C |
 
 ___
 
