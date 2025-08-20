@@ -1,8 +1,9 @@
+** Kitronik | Micro:Bit ecosystems **
 
-Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system.
-Devices communicate via **radio signals** based on **RSSI** (signal strength) to coordinate behaviors in real time.
+Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system. Communication via **radio signals** based on **RSSI** (signal strength) for real time latency.
 
 # Overview
+
 **Purpose:**
 - Create an autonomous, radio-based infrastructure for testing smart mobility concepts.
 
@@ -17,6 +18,8 @@ Devices communicate via **radio signals** based on **RSSI** (signal strength) to
 - Therefore, this implementation uses **RSSI-based communication** for simplicity.
 - No identification protocol implemented (kept lightweight for faster detection).
 
+Media Gallery:
+- [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 ---
 
 **Organization**
@@ -43,7 +46,7 @@ Sends `"on"` messages continuously to nearby devices.
 
 **Output**
 - Triggers **lamp** and **gate** devices within RSSI range.
-
+> See [Hardware Images](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 
 
 # Lamp Micro:bit
@@ -63,7 +66,6 @@ Sends `"on"` messages continuously to nearby devices.
 - Automatic lamp shutdown after timeout.
 
 
-
 # Gate Micro:bit
 
 **Purpose:** Control automatic gates using a servo motor.
@@ -79,14 +81,11 @@ Sends `"on"` messages continuously to nearby devices.
   - **Gate Closed** → Door icon.
 
 
-
 # StopBit – Traffic Lights System
 **Purpose:**
--Decentralized traffic light coordination for intersections.
-
-See the dedicated wiki page:  
-[**StopBit: Decentralized Traffic Light System**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections)
-
+- Decentralized traffic light coordination for intersections.
+- Link bellow:
+[**StopBit: Decentralized Traffic Light System Page**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections)
 
 
 ## Instructions
@@ -127,3 +126,7 @@ ___
 | Gate Closed     | Door icon             |
 | Gate Open       | Up arrow              |
 
+___
+
+
+# [**Hardware Images Page**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
