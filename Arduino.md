@@ -28,7 +28,7 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 
 ---
 
-## Main Code Overview (`src/main.cpp`)
+## Technical Highlights
 
 **The Arduino code handles three main subsystems:**  
 1. Sensor reading & RPM calculation  
@@ -90,25 +90,21 @@ if (parkingLight) {
 
 ## Instructions
 
-1. **Install PlatformIO**
-   - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and read instructions.
-   - Or via CLI:  
+**Install PlatformIO**
+   - [VS Code Extension](https://platformio.org/install/ide?install=vscode) and follow instructions.
+
+**Or via CLI:**  
      ```bash
-     pip install platformio
-     ```
+   #install framework
+   pip install platformio
 
-2. **Build the Firmware**
-   ```bash
+   #Build the Firmware
    pio run
-   ```
 
-3. **Upload to Board**
-   ```bash
+   #Upload to Board
    pio run --target upload
-   ```
 
-4. **Monitor Serial Output**
-   ```bash
+   #Monitor Serial Output
    pio device monitor
    ```
 ---
