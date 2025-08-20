@@ -1,4 +1,4 @@
-**Kitronik | Micro:Bit ecosystems**
+**Kitronik | Micro:Bit ecosystem:**
 
 Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system. Communication via **radio signals** based on **RSSI** (signal strength) for real time latency.
 
