@@ -1,3 +1,5 @@
+
+
 # 🚦 Smart City Micro:bit Project
 
 This project simulates a basic **Smart City** setup using Micro:bit devices for **smart lamps** and **automatic gates**, all communicating via radio signals. A mobile unit (e.g., a "car") sends a signal that nearby devices react to automatically.
