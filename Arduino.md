@@ -85,12 +85,11 @@ if (parkingLight) {
 
 ## Instructions
 
-**Install Arduino IDE**
+**Install Arduino IDE:**
  - Platformio VS Code Extension or others.
  - Arduinos own IDE.
- - Follow instructions
 
-**Or Via CLI**
+**Or Via CLI:**
 
 ```bash
 # Install PlatformIO globally via pip
