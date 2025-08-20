@@ -7,7 +7,7 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 ## Documentation Pages
 
 - **[Arduino](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Arduino)** – C++, sensors, LED control, CAN communication.
-- **[Kitronik / micro:bit]((https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik)** – Code for micro:bit ecosystems.
+- **[Kitronik / micro:bit](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik)** – Code for micro:bit ecosystems.
 - **[Tests & Debugging](Tests-Debugging)** – Testing strategies and debugging workflows.
 - **[Hardware Interfaces](Hardware-Interfaces)** – Pin assignment, wiring diagrams, and hardware setup.
 ---
