@@ -20,7 +20,7 @@ Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart 
 - Therefore, this implementation uses **RSSI-based communication** for simplicity.
 - No identification protocol implemented (kept lightweight for faster detection).
 
-Media Gallery:
+**Media Gallery:**
 - [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 ---
 
@@ -48,7 +48,7 @@ Sends `"on"` messages continuously to nearby devices.
 
 **Output**
 - Triggers **lamp** and **gate** devices within RSSI range.
-> See [Hardware Images](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
+> [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 
 
 # Lamp Micro:bit
@@ -66,7 +66,7 @@ Sends `"on"` messages continuously to nearby devices.
 **Output**
 - Visual feedback on the LED matrix.
 - Automatic lamp shutdown after timeout.
-
+> [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 
 # Gate Micro:bit
 
@@ -81,7 +81,7 @@ Sends `"on"` messages continuously to nearby devices.
 - LED icons show the current state:
   - **Gate Open** → Up arrow.
   - **Gate Closed** → Door icon.
-
+> [**Hardware Images Link**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
 
 # StopBit – Traffic Lights System
 **Purpose:**
@@ -128,6 +128,5 @@ ___
 | Gate Closed     | Door icon             |
 | Gate Open       | Up arrow              |
 
-___
 
-[**Click here to see the Hardware Images**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
+> [**Click here to see the Hardware Images**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
