@@ -13,20 +13,8 @@ Here we find the microcontroller logic in **C++**, developed within the **Platfo
 - Sends calculated speed via **CAN-Bus**.
 - Receives CAN messages that toggle lights and indicators.
 
----
-
-**Libraries Used:**
-| Library      | Purpose |
-|-------------|--------------------------------------|
-| [mcp_can](https://github.com/coryjfowler/MCP_CAN_lib) | Handles CAN communication using MCP2515 |
-| [SimpleTimer](https://playground.arduino.cc/Code/SimpleTimer/) | Schedules periodic tasks without blocking |
-| SPI / Wire  | Native Arduino libraries for MCP2515 and I2C |
-
-
----
-
-## Technical Highlights
 ___
+## Technical Highlights
 
 **The Arduino code handles three main subsystems:**  
 1. Sensor reading & RPM calculation  
@@ -80,6 +68,14 @@ if (parkingLight) {
     analogWrite(rightBeamPin, 64);
 }
 ```
+---
+
+**Libraries Used:**
+| Library      | Purpose |
+|-------------|--------------------------------------|
+| [mcp_can](https://github.com/coryjfowler/MCP_CAN_lib) | Handles CAN communication using MCP2515 |
+| [SimpleTimer](https://playground.arduino.cc/Code/SimpleTimer/) | Schedules periodic tasks without blocking |
+| SPI / Wire  | Native Arduino libraries for MCP2515 and I2C |
 
 ---
 
@@ -87,23 +83,9 @@ if (parkingLight) {
 
 **Install Arduino IDE:**
  - Platformio VS Code Extension or others.
+ - Platformio Via CLI.
  - Arduinos own IDE.
+ - Research and start testing.
 
-**Or Via CLI:**
-
-```bash
-# Install PlatformIO globally via pip
-pip install platformio
-
-# Build the firmware
-pio run
-
-# Upload firmware to the Arduino board
-pio run --target upload
-
-# Start the serial monitor (default 9600 baud)
-pio device monitor
-```
 ---
-
 > This Arduino logic is a core component of the vehicle system.
