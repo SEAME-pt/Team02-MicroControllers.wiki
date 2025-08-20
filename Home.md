@@ -6,18 +6,15 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 
 ## Documentation Pages
 
-- **[Arduino Folder](Arduino-Folder)** – C++ logic, PlatformIO environment, sensor reading, LED control, and CAN communication.
-- **[Kitronik / micro:bit](Kitronik-Folder)** – Python scripts, `.hex` files, simulation, and micro:bit module control.
-- **[Hex Binaries](Hex-Binaries)** – Precompiled HEX files for micro:bit flashing (optional).
+- **[Arduino](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Arduino)** – C++, sensors, LED control, CAN communication.
+- **[Kitronik / micro:bit]((https://github.com/SEAME-pt/Team02-MicroControllers/wiki/Kitronik)** – Code for micro:bit ecosystems.
 - **[Tests & Debugging](Tests-Debugging)** – Testing strategies and debugging workflows.
 - **[Hardware Interfaces](Hardware-Interfaces)** – Pin assignment, wiring diagrams, and hardware setup.
-- **[Repository Structure](Repo-Structure)** – Quick reference to directory layout.
-
 ---
 
-## Tools Table
+## Contents Table
 
-| Script / File               | Purpose |
+|  Files               | Purpose |
 |----------------------------|---------|
 | `Arduino/src/main.cpp`     | Main logic: sensor input, LED control, blinkers, CAN communication |
 | `Arduino/platformio.ini`   | PlatformIO configuration for build & deployment |
