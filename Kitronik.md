@@ -3,8 +3,6 @@
 Simulation of a **Smart City** system using **BBC Micro:bit devices** for smart lamps, automatic gates, and automated decentralized traffic light system.
 Devices communicate via **radio signals** based on **RSSI** (signal strength) to coordinate behaviors in real time.
 
----
-
 # Overview
 **Purpose:**
 - Create an autonomous, radio-based infrastructure for testing smart mobility concepts.
