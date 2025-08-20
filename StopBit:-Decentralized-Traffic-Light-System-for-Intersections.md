@@ -23,5 +23,5 @@ Implements a decentralized traffic light system using Micro:bit devices and the 
 - The green light activates only if a car is detected nearby (via strong RSSI).
 - Fast listening Turns allow for all the units to cicle in a short period.
 
-
 ---
+> Link to the [Micro:Bit Images Page](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/MicroBit-Media)
