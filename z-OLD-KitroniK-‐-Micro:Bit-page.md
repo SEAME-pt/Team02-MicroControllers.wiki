@@ -109,12 +109,3 @@ Traffic Light Control system for intersections [WIKI: Traffic Lights System](htt
 ### Micro:bit Setup
 <img src="https://github.com/SEAME-pt/Team02-MicroControllers/raw/main/Kitronik/images/microbitscheme.png" width="600" alt="Micro:bit Setup" />
 
-
----
-
-## 🧪 Future Improvements
-
-- Add remote management or scheduling
-- Implement encryption or pairing for secure communication
-
----
