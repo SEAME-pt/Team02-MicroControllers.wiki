@@ -79,10 +79,10 @@ Sends `"on"` messages continuously to nearby devices.
   - **Gate Open** → Up arrow.
   - **Gate Closed** → Door icon.
 
-# StopBit – Traffic Lights System
+# [StopBit – Traffic Lights System](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections)
 **Purpose:**
 - Decentralized traffic light coordination for intersections.
-- Link bellow:
+- Click to access:
 [**StopBit: Decentralized Traffic Light System Page**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki/StopBit:-Decentralized-Traffic-Light-System-for-Intersections)
 
 
