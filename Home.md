@@ -35,33 +35,19 @@ Embedded microcontroller logic (Arduino, micro:bit) for integration into the aut
 
 ```
 Team02-MicroControllers/
-├── Arduino/
+├── Arduino/               # Arduino development directory
 │   ├── include/
 │   ├── lib/
 │   ├── src/
-│   │   └── main.cpp
 │   ├── test/
-│   └── platformio.ini
-├── Kitronik/
+│   └── platformio.ini      # framework configuration file
+├── Kitronik/               # Code for each Hardware element 
 │   ├── accessGate/
-│   │   └── barrier.py
 │   ├── car/
-│   │   └── car.py
-│   ├── hex/
-│   │   ├── microbit-accessGate.hex
-│   │   ├── microbit-carBroadcaster.hex
-│   │   ├── microbit-lampReceiver.hex
-│   │   └── microbit-stopbit.hex
+│   ├── hex/                # hex files ready to set up on hardware
 │   ├── lamp/
-│   │   └── lamp.py
 │   ├── stopBit/
-│   │   └── stopbit.py
-│   └── images/
-│       ├── accessgate.jpg
-│       ├── lamp.jpg
-│       ├── microbitscheme.png
-│       ├── microbitlegend.png
-│       └── stop.jpg
+│   └── images/             # images
 ├── CMakeLists.txt
 └── README.md
 ```
